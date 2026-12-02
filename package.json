@@ -57,7 +57,7 @@
     "eslint-plugin-jest": "^29.17.2",
     "eslint-plugin-prettier": "^5.5.7",
     "jest": "^30.5.2",
-    "nock": "^15.0.6",
+    "nock": "^15.0.7",
     "prettier": "^3.10.1",
     "prettier-plugin-ignored": "^1.0.0",
     "rollup": "^4.68.9",
