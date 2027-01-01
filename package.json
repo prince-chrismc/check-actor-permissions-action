@@ -60,7 +60,7 @@
     "nock": "^15.0.7",
     "prettier": "^3.10.3",
     "prettier-plugin-ignored": "^1.0.0",
-    "rollup": "^4.71.1",
+    "rollup": "^5.2.1",
     "ts-jest": "^29.4.15",
     "ts-jest-resolver": "^2.0.1",
     "typescript": "^6.0.3",
